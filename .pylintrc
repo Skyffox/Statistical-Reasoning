@@ -1,0 +1,31 @@
+[MASTER]
+
+# Files and directories to ignore
+ignore=.git,__pycache__,venv
+
+
+[BASIC]
+
+# Naming conventions
+module-naming-style=snake_case
+function-naming-style=snake_case
+variable-naming-style=snake_case
+class-naming-style=PascalCase
+
+
+[FORMAT]
+
+# Maximum line length
+max-line-length=180
+
+# Indentation
+indent-string='    '
+
+
+[DESIGN]
+
+# Maximum number of arguments for a function
+max-args=7
+
+# Maximum number of local variables
+max-locals=20
