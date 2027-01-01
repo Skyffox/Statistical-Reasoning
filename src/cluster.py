@@ -1,8 +1,5 @@
 """k-means clustering on a two-dimensional toy data set, plotted step by step."""
 
-# X is the usual name for a data matrix.
-# pylint: disable=invalid-name
-
 import matplotlib.pyplot as plt
 import numpy as np
 

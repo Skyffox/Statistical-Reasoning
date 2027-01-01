@@ -38,9 +38,6 @@ This is used in the predict method of the NN class.
 @author: rein
 """
 
-# The capital names (X, Y, A, Z, Delta) follow the notation explained above.
-# pylint: disable=invalid-name
-
 import numpy as np
 
 

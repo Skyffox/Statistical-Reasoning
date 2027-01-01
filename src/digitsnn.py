@@ -12,7 +12,6 @@ N_TRAIN = 1000
 def main():
     """Train on the first N_TRAIN images and test on the rest."""
     # X and Y are the usual names for the data and target matrices.
-    # pylint: disable=invalid-name
     digits = load_digits()
     X, y = digits.data, digits.target
     print("Data shape:", X.shape)
