@@ -4,8 +4,6 @@ Neural Network in Numpy
 In this 'toy' implementation of a neural network we will follow the notational
 conventions used by Andrew Ng in his Coursera course as close as possible.
 
-This implementation is based on the one from XXX.
-
 Throughout the program we will keep our data organized in rows. Feature vectors
 are the rows in an array. The learning set is thus an array with shape (m,n).
 
